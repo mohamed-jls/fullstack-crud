@@ -15,12 +15,10 @@ const List = () => {
     }, [])
 
     return (
-
         <div className="flex flex-col gap-2 p-8">
-            <Link className="text-center text-lg text-blue-600 hover:underline" to={'/form '}>create new user →</Link>
+            <Link className="text-center text-lg text-blue-600 hover:underline" to='/form '>create new user →</Link>
             {users.map(u => <UserCard user={u} key={u.id} />)}
         </div>
-
     )
 }
 
